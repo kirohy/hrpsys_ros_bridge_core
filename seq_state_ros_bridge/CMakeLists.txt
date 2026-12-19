@@ -26,7 +26,7 @@ find_package(catkin REQUIRED COMPONENTS
   tf
   sequence_player
   robot_hardware
-  jaxon_ros_interface
+  hrpsys_ros_interface
   ${PR2_CONTROLLERS_MSGS_PACKAGE})
 
 find_package(choreonoid REQUIRED)
